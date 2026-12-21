@@ -25,8 +25,68 @@
   "image": "rideshare",
   "category": "mern",
   "links": {
-    "view": "https://rideshare-opal-two.vercel.app/",
+    "view": "https://github.com/Adityaraj1904/RideShare",
     "code": "https://github.com/AdityaR0/rideshare"
+  }
+},
+{
+  "name": "AI Developer Assistant",
+  "desc": "An AI-powered developer assistant using Google Gemini and MCP to interact with local files, Git repositories, and GitHub.",
+  "image": "ai-developer",
+  "category": "ai",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/Ai-Developer-Assistant",
+    "code": "https://github.com/Adityaraj1904/Ai-Developer-Assistant"
+  }
+},
+{
+  "name": "SmartTrip AI",
+  "desc": "An AI-powered travel assistant using Agentic RAG, LangChain, Gemini, and ChromaDB for intelligent travel planning.",
+  "image": "smarttrip",
+  "category": "ai",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/SmartTrip-AI",
+    "code": "https://github.com/Adityaraj1904/SmartTrip-AI"
+  }
+},
+{
+  "name": "LangGraph Chatbot",
+  "desc": "An intelligent conversational AI chatbot built using LangGraph, Google Gemini, and Streamlit.",
+  "image": "langgraph-chatbot",
+  "category": "ai",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/LangGraph-Chatbot",
+    "code": "https://github.com/Adityaraj1904/LangGraph-Chatbot"
+  }
+},
+{
+  "name": "Smart Customer Support Agent",
+  "desc": "An Agentic RAG-powered AI customer support chatbot built using Google Gemini and LangChain.",
+  "image": "customer-support",
+  "category": "ai",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/Smart-Customer-Support-Agent",
+    "code": "https://github.com/Adityaraj1904/Smart-Customer-Support-Agent"
+  }
+},
+{
+  "name": "Smart PDF RAG Assistant",
+  "desc": "An AI-powered PDF assistant featuring RAG, semantic search, Google Gemini, ChromaDB, React, and FastAPI.",
+  "image": "pdf-rag",
+  "category": "ai",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/pdf-ai-assistant",
+    "code": "https://github.com/Adityaraj1904/pdf-ai-assistant"
+  }
+},
+{
+  "name": "GameHub",
+  "desc": "A browser-based gaming platform featuring user accounts, game statistics, and multiple interactive game categories.",
+  "image": "gamehub",
+  "category": "games",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/GameHub",
+    "code": "https://github.com/Adityaraj1904/GameHub"
   }
 },
   {
@@ -89,6 +149,16 @@
       "code": "https://github.com/Adityaraj1904/portfolio-website"
     }
   },
+  {
+  "name": "Chai Corner",
+  "desc": "A modern and responsive tea-brand landing page built using React and Vite.",
+  "image": "chai-corner",
+  "category": "basicweb",
+  "links": {
+    "view": "https://github.com/Adityaraj1904/chai-corner",
+    "code": "https://github.com/Adityaraj1904/chai-corner"
+  }
+  },  
   {
     "name": "Greeting Card Generator",
     "desc": "Multi-occasion card generator with personalized messages, themes, and downloadable PNGs.🎉🪔 ",
